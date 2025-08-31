@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Criminalidade - Alemanha</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        .status-bar {
+            background: #27ae60;
+            color: white;
+            padding: 10px 30px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .nav-section {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            border-left: 4px solid #3498db;
+            transition: transform 0.3s ease;
+        }
+        .nav-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .nav-section h2 {
+            color: #2c3e50;
+            margin: 0 0 15px 0;
+            font-size: 1.4em;
+            display: flex;
+            align-items: center;
+        }
+        .nav-section h2::before {
+            content: "";
+            margin-right: 0px;
+            font-size: 1.2em;
+        }
+        .nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .nav-links li {
+            margin: 8px 0;
+        }
+        .nav-links a {
+            color: #34495e;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            display: block;
+            transition: all 0.3s ease;
+            border: 1px solid #e9ecef;
+            background: white;
+        }
+        .nav-links a:hover {
+            background: #3498db;
+            color: white;
+            transform: translateX(5px);
+            border-color: #3498db;
+        }
+        .highlight {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            border-left-color: #e74c3c;
+            color: white;
+        }
+        .highlight h2 {
+            color: white;
+        }
+        .highlight h2::before {
+            content: "";
+        }
+        .highlight .nav-links a {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            border-color: rgba(255,255,255,0.2);
+        }
+        .highlight .nav-links a:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateX(5px);
+        }
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        .info-box {
+            background: #e8f4fd;
+            border: 1px solid #bee5eb;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 30px;
+            color: #0c5460;
+        }
+        .info-box strong {
+            color: #0a4c57;
+        }
+        .warning-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 30px;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Análise de Criminalidade - Alemanha</h1>
+            <p>Sistema Integrado de Análise Estatística e Visualização de Dados</p>
+        </div>
+        
+        <div class="status-bar">
+            Pipeline de Análise Executado com Sucesso
+        </div>
+        
+        <div class="warning-box">
+            <strong>Nota sobre Visualizações:</strong> Se as visualizações não carregarem corretamente, 
+            certifique-se de que o JavaScript está habilitado no seu navegador. Os gráficos utilizam 
+            Plotly.js para renderização interativa.
+            <br><br>
+            <strong>📖 <a href="relatorio_visualizacoes.md" style="color: #007bff; text-decoration: none;">Relatório Detalhado das Visualizações</a></strong> - Explicação completa do conteúdo de cada página HTML
+        </div>
+        
+        <div class="info-box">
+            <strong>Informações do Sistema:</strong><br>
+            • Total de registros analisados: 100<br>
+            • Estados cobertos: 10<br>
+            • Período temporal: 10 anos<br>
+            • Última execução: 31/08/2025 16:43
+        </div>
+
+        <div class="nav-grid">
+            <div class="nav-section highlight">
+                <h2>Dashboard Principal</h2>
+                <ul class="nav-links">
+                    <li><a href="data/visualizations/comprehensive_dashboard.html">Dashboard Interativo Completo</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h2>Relatórios Executivos</h2>
+                <ul class="nav-links">
+                    <li><a href="data/reports/executive_report_20250831_165928.html">Relatório Executivo</a></li>
+                    <li><a href="data/reports/technical_report_20250831_165928.html">Relatório Técnico</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h2>Análises Temporais</h2>
+                <ul class="nav-links">
+                    <li><a href="data/visualizations/temporal_analysis_national.html">Análise Temporal Nacional</a></li>
+                    <li><a href="data/visualizations/crime_trends_by_state.html">Tendências por Estado</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h2>Análises de Correlação</h2>
+                <ul class="nav-links">
+                    <li><a href="data/visualizations/correlation_matrix_pearson.html">Matriz de Correlação</a></li>
+                    <li><a href="data/visualizations/significant_correlations.html">Correlações Significativas</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h2>Análises Geográficas</h2>
+                <ul class="nav-links">
+                    <li><a href="data/visualizations/crime_rate_heatmap.html">Mapa de Calor</a></li>
+                    <li><a href="data/visualizations/state_clustering.html">Clustering de Estados</a></li>
+                    <li><a href="data/visualizations/cluster_characteristics.html">Características dos Clusters</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <h2>Modelos Estatísticos</h2>
+                <ul class="nav-links">
+                    <li><a href="data/visualizations/regression_model_performance.html">Performance de Regressão</a></li>
+                    <li><a href="data/visualizations/overfitting_analysis.html">Análise de Overfitting</a></li>
+                    <li><a href="data/visualizations/pca_analysis.html">Análise PCA</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Sistema de Análise de Criminalidade Alemã | Desenvolvido com Python, Plotly e análise estatística avançada</p>
+            <p>Dados coletados de fontes oficiais alemãs (BKA - Bundeskriminalamt)</p>
+        </div>
+    </div>
+
+    <script>
+        // Verificar se o JavaScript está funcionando
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Index page loaded successfully');
+            
+            // Adicionar evento de clique para links externos
+            const links = document.querySelectorAll('a[target="_blank"]');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    console.log('Opening:', this.href);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

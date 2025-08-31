@@ -1,0 +1,697 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Técnico - Análise de Criminalidade Alemã</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #1f77b4;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #1f77b4;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section h2 {
+            color: #333;
+            border-left: 4px solid #1f77b4;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #555;
+            margin-top: 25px;
+        }
+        .highlight-box {
+            background-color: #e8f4fd;
+            border: 1px solid #1f77b4;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .success-box {
+            background-color: #d4edda;
+            border: 1px solid #28a745;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #1f77b4;
+        }
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        .chart-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1f77b4;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .methodology {
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        @media print {
+            body { background-color: white; }
+            .container { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Relatório Técnico - Análise de Criminalidade Alemã</h1>
+            <div class="subtitle">Análise Estatística Detalhada e Metodologia</div>
+            <div class="subtitle">Gerado em: 31/08/2025 17:30</div>
+        </div>
+        
+        
+<div class="section">
+    <h2>Metodologia</h2>
+    <div class="methodology">
+        <h3>Fontes de Dados</h3>
+        <ul>
+            <li><strong>BKA (Bundeskriminalamt):</strong> Estatísticas oficiais de criminalidade</li>
+            <li><strong>Destatis:</strong> Dados demográficos e socioeconômicos</li>
+            <li><strong>BAMF:</strong> Dados de imigração e asilo</li>
+        </ul>
+        
+        <h3>Métodos Analíticos</h3>
+        <ul>
+            <li>Análise estatística descritiva</li>
+            <li>Análise de correlação (Pearson e Spearman)</li>
+            <li>Análise de regressão múltipla</li>
+            <li>Análise de séries temporais</li>
+            <li>Clustering hierárquico e K-means</li>
+            <li>Análise de componentes principais (PCA)</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Estatísticas Descritivas</h2>
+    <div class="table-container">
+        <table><thead><tr><th>Variável</th><th>Média</th><th>Desvio Padrão</th><th>Mínimo</th><th>Máximo</th><th>Q1</th><th>Mediana</th><th>Q3</th></tr></thead><tbody>
+                <tr>
+                    <td>Jahr</td>
+                    <td>2019.50</td>
+                    <td>2.89</td>
+                    <td>2015.00</td>
+                    <td>2024.00</td>
+                    <td>2017.00</td>
+                    <td>2019.50</td>
+                    <td>2022.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Straftaten_Gesamt</td>
+                    <td>545000.00</td>
+                    <td>28867.51</td>
+                    <td>500000.00</td>
+                    <td>590000.00</td>
+                    <td>520000.00</td>
+                    <td>545000.00</td>
+                    <td>570000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Gewaltkriminalität</td>
+                    <td>29500.00</td>
+                    <td>2886.75</td>
+                    <td>25000.00</td>
+                    <td>34000.00</td>
+                    <td>27000.00</td>
+                    <td>29500.00</td>
+                    <td>32000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Diebstahl</td>
+                    <td>172500.00</td>
+                    <td>14433.76</td>
+                    <td>150000.00</td>
+                    <td>195000.00</td>
+                    <td>160000.00</td>
+                    <td>172500.00</td>
+                    <td>185000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Betrug</td>
+                    <td>89000.00</td>
+                    <td>5773.50</td>
+                    <td>80000.00</td>
+                    <td>98000.00</td>
+                    <td>84000.00</td>
+                    <td>89000.00</td>
+                    <td>94000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Rauschgiftkriminalität</td>
+                    <td>36750.00</td>
+                    <td>4330.13</td>
+                    <td>30000.00</td>
+                    <td>43500.00</td>
+                    <td>33000.00</td>
+                    <td>36750.00</td>
+                    <td>40500.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Aufklärungsquote</td>
+                    <td>0.64</td>
+                    <td>0.06</td>
+                    <td>0.55</td>
+                    <td>0.73</td>
+                    <td>0.59</td>
+                    <td>0.64</td>
+                    <td>0.69</td>
+                </tr>
+                
+                <tr>
+                    <td>População_Milhões</td>
+                    <td>6.68</td>
+                    <td>5.50</td>
+                    <td>0.70</td>
+                    <td>17.90</td>
+                    <td>1.90</td>
+                    <td>5.00</td>
+                    <td>11.10</td>
+                </tr>
+                
+                <tr>
+                    <td>Taxa_Crime_per_100k</td>
+                    <td>2048018.92</td>
+                    <td>2176219.54</td>
+                    <td>329608.94</td>
+                    <td>7714285.71</td>
+                    <td>450450.45</td>
+                    <td>1147147.15</td>
+                    <td>2894736.84</td>
+                </tr>
+                
+                <tr>
+                    <td>Asylanträge</td>
+                    <td>24000.00</td>
+                    <td>5773.50</td>
+                    <td>15000.00</td>
+                    <td>33000.00</td>
+                    <td>19000.00</td>
+                    <td>24000.00</td>
+                    <td>29000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Anerkannte_Flüchtlinge</td>
+                    <td>12500.00</td>
+                    <td>2886.75</td>
+                    <td>8000.00</td>
+                    <td>17000.00</td>
+                    <td>10000.00</td>
+                    <td>12500.00</td>
+                    <td>15000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Zuwanderung_Gesamt</td>
+                    <td>38500.00</td>
+                    <td>8660.25</td>
+                    <td>25000.00</td>
+                    <td>52000.00</td>
+                    <td>31000.00</td>
+                    <td>38500.00</td>
+                    <td>46000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Taxa_Reconhecimento</td>
+                    <td>0.52</td>
+                    <td>0.01</td>
+                    <td>0.52</td>
+                    <td>0.53</td>
+                    <td>0.52</td>
+                    <td>0.52</td>
+                    <td>0.53</td>
+                </tr>
+                
+                <tr>
+                    <td>Bevölkerung_Gesamt</td>
+                    <td>13250000.00</td>
+                    <td>1443375.67</td>
+                    <td>11000000.00</td>
+                    <td>15500000.00</td>
+                    <td>12000000.00</td>
+                    <td>13250000.00</td>
+                    <td>14500000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Arbeitslosenquote</td>
+                    <td>0.10</td>
+                    <td>0.03</td>
+                    <td>0.05</td>
+                    <td>0.14</td>
+                    <td>0.07</td>
+                    <td>0.10</td>
+                    <td>0.12</td>
+                </tr>
+                
+                <tr>
+                    <td>BIP_pro_Kopf</td>
+                    <td>44000.00</td>
+                    <td>5773.50</td>
+                    <td>35000.00</td>
+                    <td>53000.00</td>
+                    <td>39000.00</td>
+                    <td>44000.00</td>
+                    <td>49000.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Bevölkerungsdichte</td>
+                    <td>425.00</td>
+                    <td>144.34</td>
+                    <td>200.00</td>
+                    <td>650.00</td>
+                    <td>300.00</td>
+                    <td>425.00</td>
+                    <td>550.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Taxa_Imigração_per_1000</td>
+                    <td>2.87</td>
+                    <td>0.35</td>
+                    <td>2.27</td>
+                    <td>3.35</td>
+                    <td>2.58</td>
+                    <td>2.90</td>
+                    <td>3.17</td>
+                </tr>
+                
+                <tr>
+                    <td>Proporção_Crimes_Violentos</td>
+                    <td>0.05</td>
+                    <td>0.00</td>
+                    <td>0.05</td>
+                    <td>0.06</td>
+                    <td>0.05</td>
+                    <td>0.05</td>
+                    <td>0.06</td>
+                </tr>
+                
+                <tr>
+                    <td>Índice_Desenvolvimento</td>
+                    <td>-0.00</td>
+                    <td>0.00</td>
+                    <td>-0.00</td>
+                    <td>0.00</td>
+                    <td>-0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Straftaten_Gesamt_Variação_Anual</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+                
+                <tr>
+                    <td>Zuwanderung_Gesamt_Variação_Anual</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+                </tbody></table>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Análise de Correlação</h2>
+    <h3>Correlações Significativas</h3><table><thead><tr><th>Variável 1</th><th>Variável 2</th><th>Correlação Pearson</th><th>P-valor</th><th>Significância</th></tr></thead><tbody>
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Gewaltkriminalität</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Diebstahl</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Betrug</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Rauschgiftkriminalität</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Aufklärungsquote</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Asylanträge</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Anerkannte_Flüchtlinge</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Zuwanderung_Gesamt</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Bevölkerung_Gesamt</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Straftaten_Gesamt</td>
+                        <td>Arbeitslosenquote</td>
+                        <td>1.000</td>
+                        <td>0.0000</td>
+                        <td>***</td>
+                    </tr>
+                    </tbody></table><p><small>* p < 0.05, ** p < 0.01, *** p < 0.001</small></p>
+</div>
+
+<div class="section">
+    <h2>Análise de Regressão</h2>
+    <h3>Modelos para Straftaten_Gesamt</h3><table><thead><tr><th>Modelo</th><th>R² Treino</th><th>R² Teste</th><th>RMSE Teste</th><th>CV Média R²</th></tr></thead><tbody>
+                        <tr>
+                            <td>linear</td>
+                            <td>0.039</td>
+                            <td>-0.282</td>
+                            <td>28251.481</td>
+                            <td>0.036</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>ridge</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>28799.143</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>lasso</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>28799.143</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>random_forest</td>
+                            <td>0.350</td>
+                            <td>-0.001</td>
+                            <td>24973.474</td>
+                            <td>0.330</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>statsmodels_ols</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                        </tr>
+                        </tbody></table><h3>Modelos para Gewaltkriminalität</h3><table><thead><tr><th>Modelo</th><th>R² Treino</th><th>R² Teste</th><th>RMSE Teste</th><th>CV Média R²</th></tr></thead><tbody>
+                        <tr>
+                            <td>linear</td>
+                            <td>0.039</td>
+                            <td>-0.282</td>
+                            <td>2825.148</td>
+                            <td>0.036</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>ridge</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>2879.914</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>lasso</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>2879.914</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>random_forest</td>
+                            <td>0.350</td>
+                            <td>-0.001</td>
+                            <td>2497.347</td>
+                            <td>0.330</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>statsmodels_ols</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                        </tr>
+                        </tbody></table><h3>Modelos para Taxa_Crime_per_100k</h3><table><thead><tr><th>Modelo</th><th>R² Treino</th><th>R² Teste</th><th>RMSE Teste</th><th>CV Média R²</th></tr></thead><tbody>
+                        <tr>
+                            <td>linear</td>
+                            <td>0.167</td>
+                            <td>0.079</td>
+                            <td>2033872.316</td>
+                            <td>0.155</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>ridge</td>
+                            <td>0.000</td>
+                            <td>-0.000</td>
+                            <td>2119348.719</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>lasso</td>
+                            <td>0.000</td>
+                            <td>-0.000</td>
+                            <td>2119348.719</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>random_forest</td>
+                            <td>0.292</td>
+                            <td>0.433</td>
+                            <td>1595408.356</td>
+                            <td>0.321</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>statsmodels_ols</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                        </tr>
+                        </tbody></table><h3>Modelos para Aufklärungsquote</h3><table><thead><tr><th>Modelo</th><th>R² Treino</th><th>R² Teste</th><th>RMSE Teste</th><th>CV Média R²</th></tr></thead><tbody>
+                        <tr>
+                            <td>linear</td>
+                            <td>0.039</td>
+                            <td>-0.282</td>
+                            <td>0.057</td>
+                            <td>0.036</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>ridge</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>0.058</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>lasso</td>
+                            <td>0.000</td>
+                            <td>-0.332</td>
+                            <td>0.058</td>
+                            <td>0.000</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>random_forest</td>
+                            <td>0.350</td>
+                            <td>-0.001</td>
+                            <td>0.050</td>
+                            <td>0.330</td>
+                        </tr>
+                        
+                        <tr>
+                            <td>statsmodels_ols</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                            <td>0.000</td>
+                        </tr>
+                        </tbody></table>
+</div>
+
+<div class="section">
+    <h2>Análise de Clustering</h2>
+    <p><strong>Número ótimo de clusters:</strong> 3_clusters</p><h3>Características dos Clusters</h3><h4>cluster_0</h4><p><strong>Estados:</strong> Brandenburg, Berlin, Baden-Württemberg, Bayern</p><p><strong>Tamanho:</strong> 4 estados</p><ul><li><strong>Taxa_Crime_per_100k:</strong> 1091292.21</li><li><strong>Taxa_Imigração_per_1000:</strong> 2.50</li><li><strong>Arbeitslosenquote:</strong> 0.07</li><li><strong>BIP_pro_Kopf:</strong> 38000.00</li><li><strong>Bevölkerungsdichte:</strong> 275.00</li></ul><h4>cluster_1</h4><p><strong>Estados:</strong> Hessen, Hamburg, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen</p><p><strong>Tamanho:</strong> 5 estados</p><ul><li><strong>Taxa_Crime_per_100k:</strong> 1680146.93</li><li><strong>Taxa_Imigração_per_1000:</strong> 3.17</li><li><strong>Arbeitslosenquote:</strong> 0.12</li><li><strong>BIP_pro_Kopf:</strong> 49000.00</li><li><strong>Bevölkerungsdichte:</strong> 550.00</li></ul><h4>cluster_2</h4><p><strong>Estados:</strong> Bremen</p><p><strong>Tamanho:</strong> 1 estados</p><ul><li><strong>Taxa_Crime_per_100k:</strong> 7714285.71</li><li><strong>Taxa_Imigração_per_1000:</strong> 2.85</li><li><strong>Arbeitslosenquote:</strong> 0.09</li><li><strong>BIP_pro_Kopf:</strong> 43000.00</li><li><strong>Bevölkerungsdichte:</strong> 400.00</li></ul>
+</div>
+
+<div class="section">
+    <h2>Limitações e Considerações</h2>
+    <div class="warning-box">
+        <h3>Limitações do Estudo</h3>
+        <ul>
+            <li>Dados baseados em registros oficiais, podendo haver subnotificação</li>
+            <li>Correlações não implicam causalidade</li>
+            <li>Fatores externos não controlados podem influenciar os resultados</li>
+            <li>Período de análise limitado pode não capturar tendências de longo prazo</li>
+        </ul>
+    </div>
+</div>
+            
+        
+        <div class="footer">
+            <p>Relatório gerado automaticamente pelo Sistema de Análise de Criminalidade Alemã</p>
+            <p>Dados baseados em fontes oficiais: BKA, Destatis, BAMF</p>
+        </div>
+    </div>
+</body>
+</html>
+            

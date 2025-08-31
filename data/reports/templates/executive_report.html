@@ -1,0 +1,58 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+<div class="section">
+    <h2>Resumo Executivo</h2>
+    <div class="highlight-box">
+        <p><strong>Período Analisado:</strong> {{ period }}</p>
+        <p><strong>Estados Cobertos:</strong> {{ states_count }} estados alemães</p>
+        <p><strong>Total de Registros:</strong> {{ total_records:,}} registros</p>
+    </div>
+    
+    <div class="stats-grid">
+        {% for stat in key_statistics %}
+        <div class="stat-card">
+            <div class="stat-value">{{ stat.value }}</div>
+            <div class="stat-label">{{ stat.label }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="section">
+    <h2>Principais Descobertas</h2>
+    {% for finding in key_findings %}
+    <div class="{% if finding.type == 'warning' %}warning-box{% elif finding.type == 'success' %}success-box{% else %}highlight-box{% endif %}">
+        <h3>{{ finding.title }}</h3>
+        <p>{{ finding.description }}</p>
+        {% if finding.impact %}
+        <p><strong>Impacto:</strong> {{ finding.impact }}</p>
+        {% endif %}
+    </div>
+    {% endfor %}
+</div>
+
+<div class="section">
+    <h2>Tendências Identificadas</h2>
+    {% for trend in trends %}
+    <h3>{{ trend.title }}</h3>
+    <p>{{ trend.description }}</p>
+    {% if trend.chart %}
+    <div class="chart-container">
+        {{ trend.chart|safe }}
+    </div>
+    {% endif %}
+    {% endfor %}
+</div>
+
+<div class="section">
+    <h2>Recomendações</h2>
+    <ol>
+    {% for recommendation in recommendations %}
+        <li><strong>{{ recommendation.title }}:</strong> {{ recommendation.description }}</li>
+    {% endfor %}
+    </ol>
+</div>
+{% endblock %}
+            

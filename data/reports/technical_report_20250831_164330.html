@@ -1,0 +1,697 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Técnico - Análise de Criminalidade Alemã</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #1f77b4;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #1f77b4;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section h2 {
+            color: #333;
+            border-left: 4px solid #1f77b4;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #555;
+            margin-top: 25px;
+        }
+        .highlight-box {
+            background-color: #e8f4fd;
+            border: 1px solid #1f77b4;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .success-box {
+            background-color: #d4edda;
+            border: 1px solid #28a745;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #1f77b4;
+        }
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        .chart-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1f77b4;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .methodology {
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        @media print {
+            body { background-color: white; }
+            .container { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Relatório Técnico - Análise de Criminalidade Alemã</h1>
+            <div class="subtitle">Análise Estatística Detalhada e Metodologia</div>
+            <div class="subtitle">Gerado em: 31/08/2025 16:43</div>
+        </div>
+        
+        
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Metodologia&lt;/h2&gt;
+    &lt;div class=&#34;methodology&#34;&gt;
+        &lt;h3&gt;Fontes de Dados&lt;/h3&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;strong&gt;BKA (Bundeskriminalamt):&lt;/strong&gt; Estatísticas oficiais de criminalidade&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Destatis:&lt;/strong&gt; Dados demográficos e socioeconômicos&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;BAMF:&lt;/strong&gt; Dados de imigração e asilo&lt;/li&gt;
+        &lt;/ul&gt;
+        
+        &lt;h3&gt;Métodos Analíticos&lt;/h3&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Análise estatística descritiva&lt;/li&gt;
+            &lt;li&gt;Análise de correlação (Pearson e Spearman)&lt;/li&gt;
+            &lt;li&gt;Análise de regressão múltipla&lt;/li&gt;
+            &lt;li&gt;Análise de séries temporais&lt;/li&gt;
+            &lt;li&gt;Clustering hierárquico e K-means&lt;/li&gt;
+            &lt;li&gt;Análise de componentes principais (PCA)&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Estatísticas Descritivas&lt;/h2&gt;
+    &lt;div class=&#34;table-container&#34;&gt;
+        &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Variável&lt;/th&gt;&lt;th&gt;Média&lt;/th&gt;&lt;th&gt;Desvio Padrão&lt;/th&gt;&lt;th&gt;Mínimo&lt;/th&gt;&lt;th&gt;Máximo&lt;/th&gt;&lt;th&gt;Q1&lt;/th&gt;&lt;th&gt;Mediana&lt;/th&gt;&lt;th&gt;Q3&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Jahr&lt;/td&gt;
+                    &lt;td&gt;2019.50&lt;/td&gt;
+                    &lt;td&gt;2.89&lt;/td&gt;
+                    &lt;td&gt;2015.00&lt;/td&gt;
+                    &lt;td&gt;2024.00&lt;/td&gt;
+                    &lt;td&gt;2017.00&lt;/td&gt;
+                    &lt;td&gt;2019.50&lt;/td&gt;
+                    &lt;td&gt;2022.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                    &lt;td&gt;545000.00&lt;/td&gt;
+                    &lt;td&gt;28867.51&lt;/td&gt;
+                    &lt;td&gt;500000.00&lt;/td&gt;
+                    &lt;td&gt;590000.00&lt;/td&gt;
+                    &lt;td&gt;520000.00&lt;/td&gt;
+                    &lt;td&gt;545000.00&lt;/td&gt;
+                    &lt;td&gt;570000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Gewaltkriminalität&lt;/td&gt;
+                    &lt;td&gt;29500.00&lt;/td&gt;
+                    &lt;td&gt;2886.75&lt;/td&gt;
+                    &lt;td&gt;25000.00&lt;/td&gt;
+                    &lt;td&gt;34000.00&lt;/td&gt;
+                    &lt;td&gt;27000.00&lt;/td&gt;
+                    &lt;td&gt;29500.00&lt;/td&gt;
+                    &lt;td&gt;32000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Diebstahl&lt;/td&gt;
+                    &lt;td&gt;172500.00&lt;/td&gt;
+                    &lt;td&gt;14433.76&lt;/td&gt;
+                    &lt;td&gt;150000.00&lt;/td&gt;
+                    &lt;td&gt;195000.00&lt;/td&gt;
+                    &lt;td&gt;160000.00&lt;/td&gt;
+                    &lt;td&gt;172500.00&lt;/td&gt;
+                    &lt;td&gt;185000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Betrug&lt;/td&gt;
+                    &lt;td&gt;89000.00&lt;/td&gt;
+                    &lt;td&gt;5773.50&lt;/td&gt;
+                    &lt;td&gt;80000.00&lt;/td&gt;
+                    &lt;td&gt;98000.00&lt;/td&gt;
+                    &lt;td&gt;84000.00&lt;/td&gt;
+                    &lt;td&gt;89000.00&lt;/td&gt;
+                    &lt;td&gt;94000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Rauschgiftkriminalität&lt;/td&gt;
+                    &lt;td&gt;36750.00&lt;/td&gt;
+                    &lt;td&gt;4330.13&lt;/td&gt;
+                    &lt;td&gt;30000.00&lt;/td&gt;
+                    &lt;td&gt;43500.00&lt;/td&gt;
+                    &lt;td&gt;33000.00&lt;/td&gt;
+                    &lt;td&gt;36750.00&lt;/td&gt;
+                    &lt;td&gt;40500.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Aufklärungsquote&lt;/td&gt;
+                    &lt;td&gt;0.64&lt;/td&gt;
+                    &lt;td&gt;0.06&lt;/td&gt;
+                    &lt;td&gt;0.55&lt;/td&gt;
+                    &lt;td&gt;0.73&lt;/td&gt;
+                    &lt;td&gt;0.59&lt;/td&gt;
+                    &lt;td&gt;0.64&lt;/td&gt;
+                    &lt;td&gt;0.69&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;População_Milhões&lt;/td&gt;
+                    &lt;td&gt;6.68&lt;/td&gt;
+                    &lt;td&gt;5.50&lt;/td&gt;
+                    &lt;td&gt;0.70&lt;/td&gt;
+                    &lt;td&gt;17.90&lt;/td&gt;
+                    &lt;td&gt;1.90&lt;/td&gt;
+                    &lt;td&gt;5.00&lt;/td&gt;
+                    &lt;td&gt;11.10&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Taxa_Crime_per_100k&lt;/td&gt;
+                    &lt;td&gt;2048018.92&lt;/td&gt;
+                    &lt;td&gt;2176219.54&lt;/td&gt;
+                    &lt;td&gt;329608.94&lt;/td&gt;
+                    &lt;td&gt;7714285.71&lt;/td&gt;
+                    &lt;td&gt;450450.45&lt;/td&gt;
+                    &lt;td&gt;1147147.15&lt;/td&gt;
+                    &lt;td&gt;2894736.84&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Asylanträge&lt;/td&gt;
+                    &lt;td&gt;24000.00&lt;/td&gt;
+                    &lt;td&gt;5773.50&lt;/td&gt;
+                    &lt;td&gt;15000.00&lt;/td&gt;
+                    &lt;td&gt;33000.00&lt;/td&gt;
+                    &lt;td&gt;19000.00&lt;/td&gt;
+                    &lt;td&gt;24000.00&lt;/td&gt;
+                    &lt;td&gt;29000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Anerkannte_Flüchtlinge&lt;/td&gt;
+                    &lt;td&gt;12500.00&lt;/td&gt;
+                    &lt;td&gt;2886.75&lt;/td&gt;
+                    &lt;td&gt;8000.00&lt;/td&gt;
+                    &lt;td&gt;17000.00&lt;/td&gt;
+                    &lt;td&gt;10000.00&lt;/td&gt;
+                    &lt;td&gt;12500.00&lt;/td&gt;
+                    &lt;td&gt;15000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Zuwanderung_Gesamt&lt;/td&gt;
+                    &lt;td&gt;38500.00&lt;/td&gt;
+                    &lt;td&gt;8660.25&lt;/td&gt;
+                    &lt;td&gt;25000.00&lt;/td&gt;
+                    &lt;td&gt;52000.00&lt;/td&gt;
+                    &lt;td&gt;31000.00&lt;/td&gt;
+                    &lt;td&gt;38500.00&lt;/td&gt;
+                    &lt;td&gt;46000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Taxa_Reconhecimento&lt;/td&gt;
+                    &lt;td&gt;0.52&lt;/td&gt;
+                    &lt;td&gt;0.01&lt;/td&gt;
+                    &lt;td&gt;0.52&lt;/td&gt;
+                    &lt;td&gt;0.53&lt;/td&gt;
+                    &lt;td&gt;0.52&lt;/td&gt;
+                    &lt;td&gt;0.52&lt;/td&gt;
+                    &lt;td&gt;0.53&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Bevölkerung_Gesamt&lt;/td&gt;
+                    &lt;td&gt;13250000.00&lt;/td&gt;
+                    &lt;td&gt;1443375.67&lt;/td&gt;
+                    &lt;td&gt;11000000.00&lt;/td&gt;
+                    &lt;td&gt;15500000.00&lt;/td&gt;
+                    &lt;td&gt;12000000.00&lt;/td&gt;
+                    &lt;td&gt;13250000.00&lt;/td&gt;
+                    &lt;td&gt;14500000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Arbeitslosenquote&lt;/td&gt;
+                    &lt;td&gt;0.10&lt;/td&gt;
+                    &lt;td&gt;0.03&lt;/td&gt;
+                    &lt;td&gt;0.05&lt;/td&gt;
+                    &lt;td&gt;0.14&lt;/td&gt;
+                    &lt;td&gt;0.07&lt;/td&gt;
+                    &lt;td&gt;0.10&lt;/td&gt;
+                    &lt;td&gt;0.12&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;BIP_pro_Kopf&lt;/td&gt;
+                    &lt;td&gt;44000.00&lt;/td&gt;
+                    &lt;td&gt;5773.50&lt;/td&gt;
+                    &lt;td&gt;35000.00&lt;/td&gt;
+                    &lt;td&gt;53000.00&lt;/td&gt;
+                    &lt;td&gt;39000.00&lt;/td&gt;
+                    &lt;td&gt;44000.00&lt;/td&gt;
+                    &lt;td&gt;49000.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Bevölkerungsdichte&lt;/td&gt;
+                    &lt;td&gt;425.00&lt;/td&gt;
+                    &lt;td&gt;144.34&lt;/td&gt;
+                    &lt;td&gt;200.00&lt;/td&gt;
+                    &lt;td&gt;650.00&lt;/td&gt;
+                    &lt;td&gt;300.00&lt;/td&gt;
+                    &lt;td&gt;425.00&lt;/td&gt;
+                    &lt;td&gt;550.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Taxa_Imigração_per_1000&lt;/td&gt;
+                    &lt;td&gt;2.87&lt;/td&gt;
+                    &lt;td&gt;0.35&lt;/td&gt;
+                    &lt;td&gt;2.27&lt;/td&gt;
+                    &lt;td&gt;3.35&lt;/td&gt;
+                    &lt;td&gt;2.58&lt;/td&gt;
+                    &lt;td&gt;2.90&lt;/td&gt;
+                    &lt;td&gt;3.17&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Proporção_Crimes_Violentos&lt;/td&gt;
+                    &lt;td&gt;0.05&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.05&lt;/td&gt;
+                    &lt;td&gt;0.06&lt;/td&gt;
+                    &lt;td&gt;0.05&lt;/td&gt;
+                    &lt;td&gt;0.05&lt;/td&gt;
+                    &lt;td&gt;0.06&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Índice_Desenvolvimento&lt;/td&gt;
+                    &lt;td&gt;-0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;-0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;-0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Straftaten_Gesamt_Variação_Anual&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                &lt;/tr&gt;
+                
+                &lt;tr&gt;
+                    &lt;td&gt;Zuwanderung_Gesamt_Variação_Anual&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                    &lt;td&gt;0.00&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;/tbody&gt;&lt;/table&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Análise de Correlação&lt;/h2&gt;
+    &lt;h3&gt;Correlações Significativas&lt;/h3&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Variável 1&lt;/th&gt;&lt;th&gt;Variável 2&lt;/th&gt;&lt;th&gt;Correlação Pearson&lt;/th&gt;&lt;th&gt;P-valor&lt;/th&gt;&lt;th&gt;Significância&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Gewaltkriminalität&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Diebstahl&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Betrug&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Rauschgiftkriminalität&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Aufklärungsquote&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Asylanträge&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Anerkannte_Flüchtlinge&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Zuwanderung_Gesamt&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Bevölkerung_Gesamt&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    
+                    &lt;tr&gt;
+                        &lt;td&gt;Straftaten_Gesamt&lt;/td&gt;
+                        &lt;td&gt;Arbeitslosenquote&lt;/td&gt;
+                        &lt;td&gt;1.000&lt;/td&gt;
+                        &lt;td&gt;0.0000&lt;/td&gt;
+                        &lt;td&gt;***&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;&lt;small&gt;* p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001&lt;/small&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Análise de Regressão&lt;/h2&gt;
+    &lt;h3&gt;Modelos para Straftaten_Gesamt&lt;/h3&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Modelo&lt;/th&gt;&lt;th&gt;R² Treino&lt;/th&gt;&lt;th&gt;R² Teste&lt;/th&gt;&lt;th&gt;RMSE Teste&lt;/th&gt;&lt;th&gt;CV Média R²&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;linear&lt;/td&gt;
+                            &lt;td&gt;0.039&lt;/td&gt;
+                            &lt;td&gt;-0.282&lt;/td&gt;
+                            &lt;td&gt;28251.481&lt;/td&gt;
+                            &lt;td&gt;0.036&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;ridge&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;28799.143&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;lasso&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;28799.143&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;random_forest&lt;/td&gt;
+                            &lt;td&gt;0.350&lt;/td&gt;
+                            &lt;td&gt;-0.001&lt;/td&gt;
+                            &lt;td&gt;24973.474&lt;/td&gt;
+                            &lt;td&gt;0.330&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;statsmodels_ols&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        &lt;/tbody&gt;&lt;/table&gt;&lt;h3&gt;Modelos para Gewaltkriminalität&lt;/h3&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Modelo&lt;/th&gt;&lt;th&gt;R² Treino&lt;/th&gt;&lt;th&gt;R² Teste&lt;/th&gt;&lt;th&gt;RMSE Teste&lt;/th&gt;&lt;th&gt;CV Média R²&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;linear&lt;/td&gt;
+                            &lt;td&gt;0.039&lt;/td&gt;
+                            &lt;td&gt;-0.282&lt;/td&gt;
+                            &lt;td&gt;2825.148&lt;/td&gt;
+                            &lt;td&gt;0.036&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;ridge&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;2879.914&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;lasso&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;2879.914&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;random_forest&lt;/td&gt;
+                            &lt;td&gt;0.350&lt;/td&gt;
+                            &lt;td&gt;-0.001&lt;/td&gt;
+                            &lt;td&gt;2497.347&lt;/td&gt;
+                            &lt;td&gt;0.330&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;statsmodels_ols&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        &lt;/tbody&gt;&lt;/table&gt;&lt;h3&gt;Modelos para Taxa_Crime_per_100k&lt;/h3&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Modelo&lt;/th&gt;&lt;th&gt;R² Treino&lt;/th&gt;&lt;th&gt;R² Teste&lt;/th&gt;&lt;th&gt;RMSE Teste&lt;/th&gt;&lt;th&gt;CV Média R²&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;linear&lt;/td&gt;
+                            &lt;td&gt;0.167&lt;/td&gt;
+                            &lt;td&gt;0.079&lt;/td&gt;
+                            &lt;td&gt;2033872.316&lt;/td&gt;
+                            &lt;td&gt;0.155&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;ridge&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.000&lt;/td&gt;
+                            &lt;td&gt;2119348.719&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;lasso&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.000&lt;/td&gt;
+                            &lt;td&gt;2119348.719&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;random_forest&lt;/td&gt;
+                            &lt;td&gt;0.292&lt;/td&gt;
+                            &lt;td&gt;0.433&lt;/td&gt;
+                            &lt;td&gt;1595408.356&lt;/td&gt;
+                            &lt;td&gt;0.321&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;statsmodels_ols&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        &lt;/tbody&gt;&lt;/table&gt;&lt;h3&gt;Modelos para Aufklärungsquote&lt;/h3&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Modelo&lt;/th&gt;&lt;th&gt;R² Treino&lt;/th&gt;&lt;th&gt;R² Teste&lt;/th&gt;&lt;th&gt;RMSE Teste&lt;/th&gt;&lt;th&gt;CV Média R²&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;linear&lt;/td&gt;
+                            &lt;td&gt;0.039&lt;/td&gt;
+                            &lt;td&gt;-0.282&lt;/td&gt;
+                            &lt;td&gt;0.057&lt;/td&gt;
+                            &lt;td&gt;0.036&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;ridge&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;0.058&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;lasso&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;-0.332&lt;/td&gt;
+                            &lt;td&gt;0.058&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;random_forest&lt;/td&gt;
+                            &lt;td&gt;0.350&lt;/td&gt;
+                            &lt;td&gt;-0.001&lt;/td&gt;
+                            &lt;td&gt;0.050&lt;/td&gt;
+                            &lt;td&gt;0.330&lt;/td&gt;
+                        &lt;/tr&gt;
+                        
+                        &lt;tr&gt;
+                            &lt;td&gt;statsmodels_ols&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                            &lt;td&gt;0.000&lt;/td&gt;
+                        &lt;/tr&gt;
+                        &lt;/tbody&gt;&lt;/table&gt;
+&lt;/div&gt;
+
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Análise de Clustering&lt;/h2&gt;
+    &lt;p&gt;&lt;strong&gt;Número ótimo de clusters:&lt;/strong&gt; 3_clusters&lt;/p&gt;&lt;h3&gt;Características dos Clusters&lt;/h3&gt;&lt;h4&gt;cluster_0&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Estados:&lt;/strong&gt; Brandenburg, Berlin, Baden-Württemberg, Bayern&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Tamanho:&lt;/strong&gt; 4 estados&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Taxa_Crime_per_100k:&lt;/strong&gt; 1091292.21&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Taxa_Imigração_per_1000:&lt;/strong&gt; 2.50&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Arbeitslosenquote:&lt;/strong&gt; 0.07&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BIP_pro_Kopf:&lt;/strong&gt; 38000.00&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bevölkerungsdichte:&lt;/strong&gt; 275.00&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;cluster_1&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Estados:&lt;/strong&gt; Hessen, Hamburg, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Tamanho:&lt;/strong&gt; 5 estados&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Taxa_Crime_per_100k:&lt;/strong&gt; 1680146.93&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Taxa_Imigração_per_1000:&lt;/strong&gt; 3.17&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Arbeitslosenquote:&lt;/strong&gt; 0.12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BIP_pro_Kopf:&lt;/strong&gt; 49000.00&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bevölkerungsdichte:&lt;/strong&gt; 550.00&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;cluster_2&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Estados:&lt;/strong&gt; Bremen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Tamanho:&lt;/strong&gt; 1 estados&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Taxa_Crime_per_100k:&lt;/strong&gt; 7714285.71&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Taxa_Imigração_per_1000:&lt;/strong&gt; 2.85&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Arbeitslosenquote:&lt;/strong&gt; 0.09&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BIP_pro_Kopf:&lt;/strong&gt; 43000.00&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bevölkerungsdichte:&lt;/strong&gt; 400.00&lt;/li&gt;&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;div class=&#34;section&#34;&gt;
+    &lt;h2&gt;Limitações e Considerações&lt;/h2&gt;
+    &lt;div class=&#34;warning-box&#34;&gt;
+        &lt;h3&gt;Limitações do Estudo&lt;/h3&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Dados baseados em registros oficiais, podendo haver subnotificação&lt;/li&gt;
+            &lt;li&gt;Correlações não implicam causalidade&lt;/li&gt;
+            &lt;li&gt;Fatores externos não controlados podem influenciar os resultados&lt;/li&gt;
+            &lt;li&gt;Período de análise limitado pode não capturar tendências de longo prazo&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+            
+        
+        <div class="footer">
+            <p>Relatório gerado automaticamente pelo Sistema de Análise de Criminalidade Alemã</p>
+            <p>Dados baseados em fontes oficiais: BKA, Destatis, BAMF</p>
+        </div>
+    </div>
+</body>
+</html>
+            
