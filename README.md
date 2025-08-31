@@ -81,6 +81,16 @@ pip install -r requirements.txt
 python main.py
 ```
 
+5. Inicie o servidor web para visualizar os relatórios:
+```bash
+python3 -m http.server 8000
+```
+
+6. Acesse os relatórios no navegador:
+- Dashboard principal: http://localhost:8000/index.html
+- Relatórios executivos: http://localhost:8000/data/reports/
+- Visualizações: http://localhost:8000/data/visualizations/
+
 ## Resultados e Visualizações
 
 O sistema gera automaticamente relatórios executivos e técnicos, além de dashboards interativos com visualizações avançadas.
