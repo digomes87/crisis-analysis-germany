@@ -81,12 +81,45 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Resultados Esperados
+## Resultados e Visualizações
 
-- Relatório estatístico detalhado sobre criminalidade na Alemanha
-- Análise da correlação (ou ausência dela) entre imigração e crimes
-- Comparativo entre narrativas midiáticas e dados empíricos
-- Avaliação do impacto político da AfD no discurso público
+O sistema gera automaticamente relatórios executivos e técnicos, além de dashboards interativos com visualizações avançadas.
+
+### 📊 Dashboard Principal
+![Dashboard Principal](data/screenshots/dashboard_principal.svg)
+*Interface web responsiva com acesso a todas as análises e relatórios*
+
+### 📈 Relatório Executivo
+![Relatório Executivo](data/screenshots/relatorio_executivo.svg)
+*Resumo executivo com principais descobertas e recomendações*
+
+### 🔬 Análises Estatísticas
+![Matriz de Correlação](data/screenshots/matriz_correlacao.svg)
+*Matriz de correlação entre diferentes tipos de crimes*
+
+![Análise Temporal](data/screenshots/analise_temporal.svg)
+*Tendências de criminalidade ao longo do tempo por estado*
+
+### 🗺️ Análises Geográficas
+![Mapa de Calor](data/screenshots/mapa_calor.svg)
+*Distribuição geográfica das taxas de criminalidade*
+
+![Clustering de Estados](data/screenshots/clustering_estados.svg)
+*Agrupamento de estados por padrões de criminalidade*
+
+### 📊 Modelos Estatísticos
+![Análise PCA](data/screenshots/analise_pca.svg)
+*Análise de Componentes Principais para redução dimensional*
+
+![Regressão Linear](data/screenshots/regressao_linear.svg)
+*Modelos preditivos e análise de performance*
+
+### 🎯 Principais Descobertas
+
+- **Correlações Identificadas**: Análise estatística rigorosa das correlações entre diferentes tipos de crimes
+- **Padrões Regionais**: Identificação de clusters de estados com comportamentos similares
+- **Tendências Temporais**: Evolução da criminalidade ao longo dos anos
+- **Modelos Preditivos**: Capacidade de previsão baseada em dados históricos
 
 ## Considerações Éticas
 

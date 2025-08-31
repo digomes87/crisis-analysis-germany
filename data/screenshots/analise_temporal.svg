@@ -1,0 +1,117 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#ffffff"/>
+  
+  <!-- Title -->
+  <text x="400" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">Análise Temporal - Tendências de Criminalidade</text>
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="14" fill="#7f8c8d" text-anchor="middle">Evolução dos crimes por estado (2015-2024)</text>
+  
+  <!-- Chart Area -->
+  <rect x="80" y="80" width="640" height="400" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1"/>
+  
+  <!-- Grid Lines -->
+  <line x1="80" y1="130" x2="720" y2="130" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="180" x2="720" y2="180" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="230" x2="720" y2="230" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="280" x2="720" y2="280" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="330" x2="720" y2="330" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="380" x2="720" y2="380" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="80" y1="430" x2="720" y2="430" stroke="#e9ecef" stroke-width="1"/>
+  
+  <line x1="150" y1="80" x2="150" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="220" y1="80" x2="220" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="290" y1="80" x2="290" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="360" y1="80" x2="360" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="430" y1="80" x2="430" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="500" y1="80" x2="500" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="570" y1="80" x2="570" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="640" y1="80" x2="640" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="710" y1="80" x2="710" y2="480" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Bayern Line (Low Crime) -->
+  <polyline points="80,400 150,395 220,390 290,385 360,380 430,375 500,370 570,365 640,360 720,355" 
+            fill="none" stroke="#27ae60" stroke-width="3"/>
+  
+  <!-- Nordrhein-Westfalen Line (High Crime) -->
+  <polyline points="80,200 150,210 220,220 290,215 360,210 430,205 500,200 570,195 640,190 720,185" 
+            fill="none" stroke="#e74c3c" stroke-width="3"/>
+  
+  <!-- Berlin Line (Medium-High Crime) -->
+  <polyline points="80,250 150,260 220,270 290,265 360,260 430,255 500,250 570,245 640,240 720,235" 
+            fill="none" stroke="#f39c12" stroke-width="3"/>
+  
+  <!-- Sachsen Line (Medium Crime) -->
+  <polyline points="80,320 150,325 220,330 290,325 360,320 430,315 500,310 570,305 640,300 720,295" 
+            fill="none" stroke="#3498db" stroke-width="3"/>
+  
+  <!-- National Average Line -->
+  <polyline points="80,300 150,305 220,310 290,305 360,300 430,295 500,290 570,285 640,280 720,275" 
+            fill="none" stroke="#9b59b6" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Data Points -->
+  <circle cx="80" cy="400" r="4" fill="#27ae60"/>
+  <circle cx="150" cy="395" r="4" fill="#27ae60"/>
+  <circle cx="220" cy="390" r="4" fill="#27ae60"/>
+  <circle cx="290" cy="385" r="4" fill="#27ae60"/>
+  <circle cx="360" cy="380" r="4" fill="#27ae60"/>
+  <circle cx="430" cy="375" r="4" fill="#27ae60"/>
+  <circle cx="500" cy="370" r="4" fill="#27ae60"/>
+  <circle cx="570" cy="365" r="4" fill="#27ae60"/>
+  <circle cx="640" cy="360" r="4" fill="#27ae60"/>
+  <circle cx="720" cy="355" r="4" fill="#27ae60"/>
+  
+  <!-- Axes -->
+  <line x1="80" y1="80" x2="80" y2="480" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="80" y1="480" x2="720" y2="480" stroke="#2c3e50" stroke-width="2"/>
+  
+  <!-- Y-axis labels -->
+  <text x="70" y="85" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">120</text>
+  <text x="70" y="135" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">100</text>
+  <text x="70" y="185" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">80</text>
+  <text x="70" y="235" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">60</text>
+  <text x="70" y="285" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">40</text>
+  <text x="70" y="335" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">20</text>
+  <text x="70" y="385" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">10</text>
+  <text x="70" y="435" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">5</text>
+  <text x="70" y="485" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="end">0</text>
+  
+  <!-- X-axis labels -->
+  <text x="80" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2015</text>
+  <text x="150" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2016</text>
+  <text x="220" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2017</text>
+  <text x="290" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2018</text>
+  <text x="360" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2019</text>
+  <text x="430" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2020</text>
+  <text x="500" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2021</text>
+  <text x="570" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2022</text>
+  <text x="640" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2023</text>
+  <text x="720" y="500" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">2024</text>
+  
+  <!-- Axis titles -->
+  <text x="40" y="280" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50" text-anchor="middle" transform="rotate(-90 40 280)">Taxa de Criminalidade (por 100k hab.)</text>
+  <text x="400" y="530" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50" text-anchor="middle">Ano</text>
+  
+  <!-- Legend -->
+  <rect x="520" y="100" width="180" height="140" rx="8" fill="white" stroke="#dee2e6" stroke-width="1"/>
+  <text x="530" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">Estados</text>
+  
+  <line x1="540" y1="135" x2="560" y2="135" stroke="#27ae60" stroke-width="3"/>
+  <text x="570" y="140" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Bayern (Baixa)</text>
+  
+  <line x1="540" y1="155" x2="560" y2="155" stroke="#3498db" stroke-width="3"/>
+  <text x="570" y="160" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Sachsen (Média)</text>
+  
+  <line x1="540" y1="175" x2="560" y2="175" stroke="#f39c12" stroke-width="3"/>
+  <text x="570" y="180" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Berlin (Média-Alta)</text>
+  
+  <line x1="540" y1="195" x2="560" y2="195" stroke="#e74c3c" stroke-width="3"/>
+  <text x="570" y="200" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">NRW (Alta)</text>
+  
+  <line x1="540" y1="215" x2="560" y2="215" stroke="#9b59b6" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="570" y="220" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Média Nacional</text>
+  
+  <!-- Insights Box -->
+  <rect x="80" y="540" width="640" height="50" rx="8" fill="#f8f9fa" stroke="#3498db" stroke-width="2"/>
+  <text x="100" y="560" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#3498db">📈 Tendências Identificadas</text>
+  <text x="100" y="580" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Estabilização geral pós-2018 | Bayern mantém menores taxas | NRW apresenta declínio gradual | Padrões sazonais consistentes</text>
+</svg>

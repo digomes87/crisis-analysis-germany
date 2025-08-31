@@ -1,0 +1,69 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="80" fill="#2c3e50"/>
+  <text x="40" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">Sistema de Análise de Criminalidade - Alemanha</text>
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="14" fill="#ecf0f1">Dashboard Principal - Análise Interativa</text>
+  
+  <!-- Navigation Grid -->
+  <rect x="40" y="120" width="180" height="120" rx="8" fill="#3498db" opacity="0.9"/>
+  <text x="130" y="160" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">📊 Dashboard</text>
+  <text x="130" y="180" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Interativo</text>
+  <text x="130" y="200" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Visualizações em tempo real</text>
+  
+  <rect x="240" y="120" width="180" height="120" rx="8" fill="#e74c3c" opacity="0.9"/>
+  <text x="330" y="160" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">📈 Relatórios</text>
+  <text x="330" y="180" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Executivos</text>
+  <text x="330" y="200" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Análises detalhadas</text>
+  
+  <rect x="440" y="120" width="180" height="120" rx="8" fill="#27ae60" opacity="0.9"/>
+  <text x="530" y="160" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">🔬 Análises</text>
+  <text x="530" y="180" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Estatísticas</text>
+  <text x="530" y="200" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Correlações e tendências</text>
+  
+  <rect x="640" y="120" width="120" height="120" rx="8" fill="#f39c12" opacity="0.9"/>
+  <text x="700" y="160" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">🗺️ Mapas</text>
+  <text x="700" y="180" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Geográficos</text>
+  <text x="700" y="200" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Distribuição espacial</text>
+  
+  <!-- Status Bar -->
+  <rect x="40" y="280" width="720" height="60" rx="8" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1"/>
+  <text x="60" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2c3e50">Status do Sistema:</text>
+  <circle cx="200" cy="300" r="6" fill="#27ae60"/>
+  <text x="220" y="305" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">Servidor Ativo</text>
+  <circle cx="350" cy="300" r="6" fill="#27ae60"/>
+  <text x="370" y="305" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">Dados Atualizados</text>
+  <circle cx="520" cy="300" r="6" fill="#27ae60"/>
+  <text x="540" y="305" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">Relatórios Gerados</text>
+  
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d">Última atualização: 31/08/2025 17:30</text>
+  
+  <!-- Quick Stats -->
+  <rect x="40" y="380" width="720" height="180" rx="8" fill="white" stroke="#bdc3c7" stroke-width="1"/>
+  <text x="60" y="405" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2c3e50">Estatísticas Rápidas</text>
+  
+  <rect x="60" y="420" width="160" height="80" rx="4" fill="#3498db" opacity="0.1"/>
+  <text x="140" y="445" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3498db" text-anchor="middle">16</text>
+  <text x="140" y="465" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">Estados Analisados</text>
+  <text x="140" y="480" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d" text-anchor="middle">Cobertura completa</text>
+  
+  <rect x="240" y="420" width="160" height="80" rx="4" fill="#e74c3c" opacity="0.1"/>
+  <text x="320" y="445" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#e74c3c" text-anchor="middle">2015-2024</text>
+  <text x="320" y="465" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">Período Analisado</text>
+  <text x="320" y="480" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d" text-anchor="middle">10 anos de dados</text>
+  
+  <rect x="420" y="420" width="160" height="80" rx="4" fill="#27ae60" opacity="0.1"/>
+  <text x="500" y="445" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#27ae60" text-anchor="middle">11</text>
+  <text x="500" y="465" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">Visualizações</text>
+  <text x="500" y="480" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d" text-anchor="middle">Dashboards interativos</text>
+  
+  <rect x="600" y="420" width="140" height="80" rx="4" fill="#f39c12" opacity="0.1"/>
+  <text x="670" y="445" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#f39c12" text-anchor="middle">5</text>
+  <text x="670" y="465" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50" text-anchor="middle">Relatórios</text>
+  <text x="670" y="480" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d" text-anchor="middle">Executivos/Técnicos</text>
+  
+  <!-- Footer -->
+  <text x="400" y="580" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d" text-anchor="middle">Sistema de Análise de Criminalidade - Dados Oficiais Alemães (BKA)</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="400" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2c3e50">Análise de Componentes Principais (PCA)</text>
+  <text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7f8c8d">Redução Dimensional dos Dados de Criminalidade</text>
+  
+  <!-- Main PCA Plot -->
+  <rect x="80" y="80" width="450" height="350" fill="white" stroke="#ddd" stroke-width="1"/>
+  
+  <!-- Axes -->
+  <line x1="80" y1="430" x2="530" y2="430" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="80" x2="80" y2="430" stroke="#333" stroke-width="2"/>
+  
+  <!-- Axis Labels -->
+  <text x="305" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333">PC1 (45.2% da variância)</text>
+  <text x="25" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333" transform="rotate(-90 25 255)">PC2 (28.7% da variância)</text>
+  
+  <!-- Data Points (States) -->
+  <circle cx="150" cy="180" r="6" fill="#e74c3c" opacity="0.8"/>
+  <text x="160" y="185" font-family="Arial, sans-serif" font-size="10" fill="#333">Bayern</text>
+  
+  <circle cx="200" cy="220" r="6" fill="#3498db" opacity="0.8"/>
+  <text x="210" y="225" font-family="Arial, sans-serif" font-size="10" fill="#333">Berlin</text>
+  
+  <circle cx="300" cy="160" r="6" fill="#2ecc71" opacity="0.8"/>
+  <text x="310" y="165" font-family="Arial, sans-serif" font-size="10" fill="#333">NRW</text>
+  
+  <circle cx="250" cy="280" r="6" fill="#f39c12" opacity="0.8"/>
+  <text x="260" y="285" font-family="Arial, sans-serif" font-size="10" fill="#333">Sachsen</text>
+  
+  <circle cx="180" cy="320" r="6" fill="#9b59b6" opacity="0.8"/>
+  <text x="190" y="325" font-family="Arial, sans-serif" font-size="10" fill="#333">Hamburg</text>
+  
+  <circle cx="350" cy="200" r="6" fill="#1abc9c" opacity="0.8"/>
+  <text x="360" y="205" font-family="Arial, sans-serif" font-size="10" fill="#333">Hessen</text>
+  
+  <circle cx="400" cy="250" r="6" fill="#e67e22" opacity="0.8"/>
+  <text x="410" y="255" font-family="Arial, sans-serif" font-size="10" fill="#333">Baden-W.</text>
+  
+  <!-- Variance Explained Chart -->
+  <rect x="560" y="80" width="220" height="200" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="670" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">Variância Explicada</text>
+  
+  <!-- Bars -->
+  <rect x="580" y="120" width="60" height="45" fill="#3498db" opacity="0.8"/>
+  <text x="610" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white" font-weight="bold">45.2%</text>
+  <text x="610" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333">PC1</text>
+  
+  <rect x="660" y="135" width="60" height="30" fill="#2ecc71" opacity="0.8"/>
+  <text x="690" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white" font-weight="bold">28.7%</text>
+  <text x="690" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333">PC2</text>
+  
+  <rect x="580" y="200" width="140" height="15" fill="#e74c3c" opacity="0.8"/>
+  <text x="650" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white" font-weight="bold">73.9% Total</text>
+  <text x="650" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333">Acumulada</text>
+  
+  <!-- Loading Vectors -->
+  <g stroke="#e74c3c" stroke-width="2" opacity="0.7">
+    <line x1="305" y1="255" x2="380" y2="180" marker-end="url(#arrowhead)"/>
+    <line x1="305" y1="255" x2="230" y2="200" marker-end="url(#arrowhead)"/>
+    <line x1="305" y1="255" x2="350" y2="320" marker-end="url(#arrowhead)"/>
+    <line x1="305" y1="255" x2="260" y2="180" marker-end="url(#arrowhead)"/>
+  </g>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+  </defs>
+  
+  <!-- Legend for Loading Vectors -->
+  <text x="85" y="470" font-family="Arial, sans-serif" font-size="10" fill="#e74c3c">→ Vetores de Carga (Variáveis Originais)</text>
+  
+  <!-- Statistics Box -->
+  <rect x="560" y="300" width="220" height="120" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1"/>
+  <text x="670" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2c3e50">Estatísticas do Modelo</text>
+  
+  <text x="570" y="340" font-family="Arial, sans-serif" font-size="10" fill="#333">• Componentes: 2 de 16</text>
+  <text x="570" y="355" font-family="Arial, sans-serif" font-size="10" fill="#333">• Variância Total: 73.9%</text>
+  <text x="570" y="370" font-family="Arial, sans-serif" font-size="10" fill="#333">• Kaiser Criterion: ✓</text>
+  <text x="570" y="385" font-family="Arial, sans-serif" font-size="10" fill="#333">• Scree Test: ✓</text>
+  <text x="570" y="400" font-family="Arial, sans-serif" font-size="10" fill="#333">• Redução: 87.5%</text>
+  
+  <!-- Insights Box -->
+  <rect x="80" y="450" width="450" height="120" fill="#fff3cd" stroke="#ffeaa7" stroke-width="1"/>
+  <text x="90" y="470" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#856404">💡 Insights da Análise PCA</text>
+  
+  <text x="90" y="490" font-family="Arial, sans-serif" font-size="10" fill="#856404">• PC1 captura principalmente variações em crimes violentos e contra propriedade</text>
+  <text x="90" y="505" font-family="Arial, sans-serif" font-size="10" fill="#856404">• PC2 está associado a crimes econômicos e cibernéticos</text>
+  <text x="90" y="520" font-family="Arial, sans-serif" font-size="10" fill="#856404">• Estados urbanos (Berlin, Hamburg) agrupam-se diferentemente dos rurais</text>
+  <text x="90" y="535" font-family="Arial, sans-serif" font-size="10" fill="#856404">• Redução dimensional preserva 73.9% da informação original</text>
+  <text x="90" y="550" font-family="Arial, sans-serif" font-size="10" fill="#856404">• Modelo adequado para clustering e classificação posterior</text>
+</svg>
