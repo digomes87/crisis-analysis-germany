@@ -5,8 +5,8 @@ Módulo de Visualização de Dados
 Este módulo cria visualizações avançadas para análise de criminalidade,
 imigração e fatores socioeconômicos na Alemanha.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import pandas as pd

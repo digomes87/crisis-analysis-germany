@@ -5,8 +5,8 @@ Sistema de Geração de Relatórios Automatizados
 Este módulo gera relatórios abrangentes em PDF e HTML sobre a análise
 de criminalidade, imigração e fatores socioeconômicos na Alemanha.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import pandas as pd

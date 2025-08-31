@@ -5,8 +5,8 @@ Módulo de Processamento e Limpeza de Dados
 Este módulo é responsável pelo processamento, limpeza e preparação
 dos dados coletados para análise estatística.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import pandas as pd

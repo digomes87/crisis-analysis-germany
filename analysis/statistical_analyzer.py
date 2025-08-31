@@ -5,8 +5,8 @@ Módulo de Análise Estatística e Correlações
 Este módulo implementa análises estatísticas avançadas para investigar
 relações entre criminalidade, imigração e fatores socioeconômicos na Alemanha.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import pandas as pd

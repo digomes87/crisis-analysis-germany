@@ -7,7 +7,7 @@ visualização e geração de relatórios sobre dados de criminalidade alemães.
 """
 
 __version__ = "1.0.0"
-__author__ = "Análise de Dados"
+__author__ = "Diego Go"
 
 # Importações principais
 from .data_collector import GermanCrimeDataCollector

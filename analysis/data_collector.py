@@ -6,8 +6,8 @@ Este módulo é responsável pela coleta de dados oficiais de criminalidade
 da Alemanha, principalmente do BKA (Bundeskriminalamt) e outras fontes
 governamentais confiáveis.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import requests

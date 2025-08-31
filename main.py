@@ -5,8 +5,8 @@ Análise de Crimes na Alemanha: Refugiados e Segurança Pública (2015-2024)
 Este script principal coordena a análise rigorosa dos dados de criminalidade
 na Alemanha desde 2015, verificando correlações entre imigração e criminalidade.
 
-Autor: Análise de Dados
-Data: 2024
+Autor: Diego Go
+Data: 2025
 """
 
 import os
